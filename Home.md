@@ -81,4 +81,4 @@ or:
 Contact:
 --------
 
-If you have questions on this repository or documentation, or would otherwise like to contact me (Cat McGhan), please do so at <cat.mcghan@uc.edu>! :)
+If you have questions about this repository or documentation, or would otherwise like to contact the primary author (Cat McGhan), please do so at <cat.mcghan@uc.edu>! :)
