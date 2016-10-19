@@ -8,6 +8,7 @@ It's recommended that, if you want to modify the files in this git repo, that yo
 Programs:
 * git is needed to download the files in this repository at the commandline
  * otherwise, you need to grab the zip file of the repo from the website using your favorite webbrowser
+ * e.g., https://github.com/cmcghan/vagrant-rss/archive/master.zip
  * e.g., https://github.com/cmcghan/vagrant-rss/archive/ubuntu-16.04-xenial.zip
 * git-gui is a GUI frontend for git (invoked by "git gui" at the commandline), and should come installed with git
 * git-cola is another GUI frontend for git
