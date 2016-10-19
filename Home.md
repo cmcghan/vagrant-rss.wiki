@@ -19,14 +19,14 @@ Development tools:
 * spyder is a text editor with some extras
 
 Install command at terminal prompt:
-"""
+
     sudo apt-get install git git-gui git-cola meld gitg giggle geany spyder
-"""
+
 
 Programs:
-"""
+
     sudo apt-get install vagrant virtualbox
-"""
+
 
 License modification:
 ---------------------
@@ -48,23 +48,23 @@ If you work at another institution or company, or are helping in your own unfund
 Rather than reproducing the full LICENSE file every time at the top of each file, a minimal license heading can instead be included at the top of each (new or modified) file in the repository, referring back to the main LICENSE file.
 
 e.g.:
-"""
+
     # Copyright by California Institute of Technology
     # All rights reserved. See LICENSE file at:
     # https://github.com/cmcghan/vagrant-rss
-"""
+
 or:
-"""
+
     # Copyright by University of Cincinnati
     # All rights reserved. See LICENSE file at:
     # https://github.com/cmcghan/vagrant-rss
-"""
+
 or:
-"""
+
     # Copyright by California Institute of Technology, University of Cincinnati
     # All rights reserved. See LICENSE file at:
     # https://github.com/cmcghan/vagrant-rss
-"""
+
 or:
 
    # Copyright by <your institution here>
