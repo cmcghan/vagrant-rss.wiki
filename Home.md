@@ -24,7 +24,7 @@ Installation command to use at terminal prompt:
     sudo apt-get install git git-gui git-cola meld gitg giggle geany spyder
 
 
-### Programs:
+### Programs to test usability of files:
 
     sudo apt-get install vagrant virtualbox
 
