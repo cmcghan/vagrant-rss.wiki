@@ -67,8 +67,8 @@ or:
 
 or:
 
-   # Copyright by <your institution here>
-   # All rights reserved. See LICENSE file at:
-   # https://github.com/cmcghan/vagrant-rss
+    # Copyright by <your institution here>
+    # All rights reserved. See LICENSE file at:
+    # https://github.com/cmcghan/vagrant-rss
 
 If you have questions on this repository or documentation, or would otherwise like to contact me (Cat McGhan), please do so at ( cat.mcghan@uc.edu )! :)
