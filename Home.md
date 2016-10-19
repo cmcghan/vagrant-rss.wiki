@@ -67,6 +67,12 @@ or:
 
 or:
 
+    # Copyright by California Institute of Technology, University of Cincinnati, <your institution here>
+    # All rights reserved. See LICENSE file at:
+    # https://github.com/cmcghan/vagrant-rss
+
+or:
+
     # Copyright by <your institution here>
     # All rights reserved. See LICENSE file at:
     # https://github.com/cmcghan/vagrant-rss
