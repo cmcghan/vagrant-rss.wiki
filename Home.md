@@ -1,3 +1,6 @@
+Welcome
+=======
+
 Welcome to the vagrant-rss wiki!
 
 Recommended O/S and programs for editing these files:
@@ -76,5 +79,8 @@ or:
     # Copyright by <your institution here>
     # All rights reserved. See LICENSE file at:
     # https://github.com/cmcghan/vagrant-rss
+
+Contact:
+--------
 
 If you have questions on this repository or documentation, or would otherwise like to contact me (Cat McGhan), please do so at <cat.mcghan@uc.edu>! :)
