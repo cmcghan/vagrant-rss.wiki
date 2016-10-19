@@ -31,7 +31,7 @@ Programs:
 License modification:
 ---------------------
 
-Note that we use the BSD 3-clause license here. **This should not be changed**.
+Note that we use the **BSD 3-clause** license here. **This should not be changed**.
 
 We have modeled the text for the LICENSE copyright-owner(s)-wording using these two sources as a guideline:
 * https://github.com/tulip-control/tulip-control/blob/master/LICENSE -- main text
