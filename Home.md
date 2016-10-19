@@ -1,7 +1,5 @@
-Welcome
-=======
-
 Welcome to the vagrant-rss wiki!
+================================
 
 Recommended O/S and programs for editing these files:
 -----------------------------------------------------
