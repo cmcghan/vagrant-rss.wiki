@@ -19,12 +19,12 @@ It's recommended that, if you want to modify the files in this git repo, that yo
 * geany is a text editor with some extras
 * spyder is a text editor with some extras
 
-Installation command to use at terminal prompt:
+Installation command to use at terminal prompt if editing files (under Ubuntu):
 
     sudo apt-get install git git-gui git-cola meld gitg giggle geany spyder
 
 
-### Programs to test usability of files:
+### Programs to test usability of files (under Ubuntu):
 
     sudo apt-get install vagrant virtualbox
 
